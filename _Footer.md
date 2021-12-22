@@ -1,1 +1,1 @@
-<img src="https://github.com/tencentyun/iot-link-android/wiki/images/detect_flow.jpg" width = "50%" height = "50%" div align=center />
+<img src="https://raw.githubusercontent.com/wiki/tencentyun/iot-link-android/images/detect_flow.jpg" width = "50%" height = "50%" div align=center />
